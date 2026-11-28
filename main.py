@@ -50,10 +50,15 @@ def main():
         print("- Blue {}".format(blue))
         print("- Hex {}".format(color))
 
+        print("- Red Binary {}".format("{:08b}".format(red)))
+        print("- Green Binary {}".format("{:08b}".format(green)))
+        print("- Blue Binary {}".format("{:08b}".format(blue)))
+
     except Exception:
         print("Couldn't perform the designed task due to the invalid input values.")
 
     print("Program ending.")
 
 
-main()
+if __name__ == "__main__":
+    main()
